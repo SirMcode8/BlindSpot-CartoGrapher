@@ -1,0 +1,6 @@
+{
+  "name": "BlindSpot Cartographer",
+  "description": "Mapping the gaps in human knowledge with AI cross-domain analysis",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
